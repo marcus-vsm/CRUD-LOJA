@@ -1,6 +1,7 @@
 import entities.DataBaseConnection;
 
 import java.sql.Connection;
+import java.sql.SQLException;
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -11,11 +12,12 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         Locale.setDefault(Locale.US);
 
-        Connection connection = DataBaseConnection.getInstance().connection();
-
-
-
-
+        try {
+            Connection connection = DataBaseConnection.getInstance().connection();
+            connection.prepareStatement(sql:"SELECT * FROM produtos")
+        } catch (SQLException ex){
+            ex.printStackTrace();
+        }
         sc.close();
     }
 }
