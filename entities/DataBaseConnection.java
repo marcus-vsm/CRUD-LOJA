@@ -12,7 +12,7 @@ public class DataBaseConnection {
 
         private DataBaseConnection(){
             try {
-                connection = DriverManager.getConnection(url:"jdbc:postgresql://localhost:5432/Marcus", user:"Marcus", password:"051170");
+                connection = DriverManager.getConnection("jdbc:postgresql://localhost:5432/marcus", "postgres", "051170");
             } catch (SQLException ex){
                 throw new RuntimeException("Ocorreu um erro ao se conectar com banco de dados!");
             }

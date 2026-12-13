@@ -1,20 +1,25 @@
 package entities;
 
-public class produtos {
+public class Produtos {
 
     private int id;
     private String brand;
     private String model;
     private int price;
 
-    public produtos(int price, String brand, String model, int id) {
+    public Produtos(int price, String brand, String model, int id) {
         this.price = price;
         this.brand = brand;
         this.model = model;
         this.id = id;
     }
-    public produtos(int price, String brand, String model) {
+    public Produtos(int price, String brand, String model) {
         this.price = price;
+        this.brand = brand;
+        this.model = model;
+    }
+
+    public Produtos(String brand, String model) {
         this.brand = brand;
         this.model = model;
     }
